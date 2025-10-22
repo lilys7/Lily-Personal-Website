@@ -1,0 +1,77 @@
+body {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    background-color: #ced4e0;;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh; 
+    margin: 0;
+}
+
+/*Back button styling*/
+.back-button {
+    position: absolute;
+    top: 1.5rem;
+    left: 2rem;
+    background-color: white;
+    color: #4a5759;
+    text-decoration: none;
+    padding: 0.5rem 1rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    font-weight: bold;
+    transition: all 0.2s ease;
+}
+
+.back-button:hover {
+    background-color: #4a5759;
+    color: white;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+
+h1 {
+    text-align: center;
+    color: #4a5759;
+    margin-bottom: 2rem;
+}
+
+
+.contact-container {
+    text-align: center;
+}
+
+/* White contact box */
+.contact-box {
+    background-color: white;
+    padding: 2rem 3rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+    display: inline-block;
+}
+
+/*Text inside the box*/
+.contact-text h2 {
+    color: black;
+    margin: 1rem 0;
+    font-weight: normal;
+}
+
+
+em {
+    color: #4a5759;
+    font-style: normal;
+    font-weight: bold;
+}
+
+/*Links for email and phone*/
+.contact-text a {
+    color: #4a5759;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.contact-text a:hover {
+    color: darkgreen;
+    text-decoration: underline;
+}

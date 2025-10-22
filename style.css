@@ -1,0 +1,132 @@
+body {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    margin: 0;
+    background-color: #ced4e0;
+}
+
+/*Navigation styling*/
+nav ul {
+    display: flex;
+    justify-content: flex-end;
+    width: 90%;
+    margin: 0 auto;
+    padding: 1rem 0;
+}
+
+nav ul li {
+    list-style: none;
+    padding: 0.75rem 1.25rem;
+    font-weight: bold;
+}
+
+nav ul li:hover {
+    color: darkgreen;
+    cursor: pointer;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+a:hover {
+    color: #4a5759;
+}
+
+#intro {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 3rem;
+}
+
+
+.intro-image {
+    position: relative;
+    display: inline-block;
+    transform: translateX(-3rem);
+}
+
+.intro-image img {
+    width: 30rem;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+/* Overlapping text box */
+.intro-text {
+    position: absolute;
+    bottom: -1rem;
+    right: -15rem; 
+    background-color: white;
+    color: black;
+    padding: 1.5rem;
+    width: 23rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+.intro-text h1 {
+    margin: 0;
+    font-size: 1.8rem;
+    
+}
+
+.intro-text h3 {
+    margin: 0.5rem 0;
+    font-weight: normal;
+    font-size: 1rem;
+    text-align: center;
+}
+
+
+/* Section styling */
+hr {
+    margin: 3rem auto;
+    width: 80%;
+    border: none;
+    border-top: 2px solid #171b2b;
+    border-radius: 60%;
+}
+
+h1, h2 {
+    color: #4a5759;
+    text-align: center;
+}
+/*about me section*/
+#about {
+    justify-content: center;
+    text-align: center;
+    width: 80%;
+    margin: 0 auto;
+}
+
+/*Experience section*/
+#Experience {
+    justify-content: center;
+    text-align: center;
+    width: 80%;
+    margin: 0 auto;
+}
+
+.experience {
+    margin-bottom: 2rem;
+}
+
+/*hobby section*/
+#Hobbies {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    text-align: center;
+    margin: auto;
+    width: 80%;
+}
+
+.hobby img {
+    width: 10rem;
+    height: 10rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
